@@ -49,10 +49,8 @@ const ChatContainer = () => {
         },
       });
 
-      // 🔴 IMPORTANT: stop socket updates first
       unsubscribeFromMessages();
 
-      // 🔴 Clear UI instantly
       setMessages([]);
       setSelectedUser(null);
     } catch (error) {
